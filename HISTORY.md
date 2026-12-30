@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## 1.2.1 - 2026-12-30
+### Fixed
+    - Declared supported extensions now include gz, chd, cso, zso and cue (all natively readable by PCSX2), so RetroArch associates these disc images with the core instead of skipping them
+
 ## 1.2.0 - 2024-12-23
 ### Fixed
     - Canonical pcsx2 command (*nix systems are CASE SENSITIVE and most systems install pcsx2 as pcsx2 and not PCSX2)
