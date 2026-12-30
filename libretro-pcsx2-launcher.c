@@ -44,9 +44,9 @@ void retro_get_system_info(struct retro_system_info *info)
 {
    memset(info, 0, sizeof(*info));
    info->library_name     = "PCSX2 Launcher";
-   info->library_version  = "1.2.0";
+   info->library_version  = "1.2.1";
    info->need_fullpath    = true;
-   info->valid_extensions = "bin|iso|img|nrg|mdf|z|z2|bz2|dump";
+   info->valid_extensions = "bin|iso|img|nrg|mdf|z|z2|bz2|dump|gz|chd|cso|zso|cue";
 }
 
 static retro_video_refresh_t video_cb;
